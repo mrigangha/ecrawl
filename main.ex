@@ -1,9 +1,7 @@
 Mix.install([
   {:req, "~> 0.4"},
-  {:floki, "~> 0.36"}
+  {:floki, "~> 0.36"},
+  {:jason, "~> 1.4"}
 ])
 
-info = Crawler.crawl_recursively("https://tailz.in")
-
-IO.inspect(info)
-# Crawler.crawl_links(links)
+Crawler.run("https://tailz.in", 2)
